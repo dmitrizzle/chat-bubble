@@ -20,5 +20,12 @@
   "bugs": {
     "url": "https://github.com/dmitrizzle/chat-bubble/issues"
   },
-  "homepage": "https://github.com/dmitrizzle/chat-bubble#readme"
+  "homepage": "https://github.com/dmitrizzle/chat-bubble#readme",
+  "scripts": {
+    "test": "jest --env=jsdom --runInBand"
+  },
+  "devDependencies": {
+    "jest": "29.7.0",
+    "jest-environment-jsdom": "29.7.0"
+  }
 }
